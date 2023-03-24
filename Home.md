@@ -42,26 +42,48 @@ embarrassment. On each of these lines, print the vampire’s number (vampires ar
 in order of appearance in the input) followed by a list of directions to avoid. For instance, if a vampire is
 exposed to a south-facing mirror and an east-facing mirror, he/she is exposed in the directions north andwest. Directions should be printed in alphabetical order (e.g., north west, not west north). If no vampires
 are suffering from embarrassment, output the word none. Imitate the sample output.
+
 Sample Input
 4 2 4
+
 1 1
+
 2 1
+
 3 4
+
 6 2
+
 1 2
+
 1 6
+
 S 0 4 2 4
+
 W 4 2 4 0
+
 N 6 4 7 4
+
 S 6 5 7 5
+
 1 0 2
+
 20 20
+
 W 30 10 30 30
+
 N 25 20 27 20
+
 0 0 0
+
 Sample Output
+
 Case 1:
+
 vampire 1 east
+
 vampire 2 east north
+
 Case 2:
+
 none
