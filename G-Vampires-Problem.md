@@ -44,6 +44,7 @@ exposed to a south-facing mirror and an east-facing mirror, he/she is exposed in
 are suffering from embarrassment, output the word none. Imitate the sample output.
 
 Sample Input
+
 4 2 4
 
 1 1
